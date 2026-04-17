@@ -137,6 +137,9 @@ Expense-Tracker-Data-Science/
 ![Dashboard](images/dashboard_pie.png)
 
 
+![Dashboard](images/dashboard_insights.png)
+
+
 
 
 
