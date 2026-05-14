@@ -1,6 +1,5 @@
-💰 Expense Tracker App using Data Science
+# 💰 Expense Tracker App using Data Science
 
-""GitHub" (https://img.shields.io/badge/GitHub-Profile-black?logo=github)" (https://github.com/Nikhatjahan85)
 
 
 
